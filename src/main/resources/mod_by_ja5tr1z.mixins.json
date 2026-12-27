@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.ja5tr1z.mod_by_ja5tr1z.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MouseHandlerMixin",
+    "CreativeTabReleaseMixin"
+  ],
+  "injectors": {
+    "default": "MouseHandlerMixin"
+  }
+}

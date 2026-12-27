@@ -1,0 +1,54 @@
+License by Ja5tr1Z (LbJZ) — Version 1.0.0
+Copyright (c) 2026 Ja5tr1Z. All rights reserved.
+
+1. Definitions
+"Mod" means the software, source code, assets, and documentation provided under this license.
+"Original Mod" means the unmodified version of the Mod as distributed by the Licensor.
+"Modified Version" means any derivative of the Mod, including changes to code, assets, or data.
+"Assets" means textures, sounds, models, and any other non-code content included in the Mod.
+"Port" means a version of the Mod adapted solely for a different Minecraft version or mod loader, without adding, removing, or altering any functionality (bug fixes are permitted).
+"Addon" means a separate project designed to function with the Mod as a dependency. An Addon may declare the Mod as a dependency and reference its public API, but must not copy, modify, bundle, embed, or redistribute any part of the Mod's code or Assets.
+"Commercial Use" means any use intended for financial gain, including paid servers, paid modpacks, or monetized distributions.
+"Official Repository" means the GitHub repository designated by the Licensor for the Mod.
+"Licensor" means Ja5tr1Z.
+
+2. Grant of Rights
+2.1. You may use the Original Mod in any project, commercial or non-commercial, provided that the Mod is not modified and attribution is provided as described in Section 4.
+2.2. You may distribute the Original Mod on any platform, provided that you include: the Mod name and version, the Mod author (Ja5tr1Z), the License name and version (LbJZ 1.0.0), and a link to the Official Repository.
+2.3. You may modify the Mod for private, non-commercial use, and share such modifications only within a private group of friends, without public distribution.
+
+3. Restrictions
+3.1. You may not distribute, publish, or share any Modified Version of the Mod publicly, except for Ports as expressly permitted in Section 5.2.
+3.2. Except as expressly permitted in Sections 2.1, 5.2, and 5.3, you may not use any part of the Mod's code or assets in any other project, even with attribution.
+3.3. You may not claim authorship of the Mod or any Modified Version. For Ports, the porter claims authorship only of the adaptation code and does not claim rights to the original code or assets, as detailed in Section 5.2.
+3.4. You may not sell the Mod as a standalone product, nor create a modpack or project whose primary purpose is to sell access to the Mod, including bundling the Mod with unrelated mods as a pretext for sale.
+3.5. You may not use the Mod for any illegal, harmful, or deceptive purposes.
+3.6. Any commercial use must comply with the Minecraft EULA and the Minecraft Usage Guidelines.
+
+4. Attribution and Visibility
+Any distribution of the Original Mod or a Port under this License, commercial or non-commercial, must clearly display: the Mod name and version, the Mod author (Ja5tr1Z), the License name and version (LbJZ 1.0.0), and a link to the Official Repository. In standard modded environments, the mod list entry with its description is sufficient. If the mod list is hidden or unavailable, this information must be prominently displayed in the project description, main menu, or similar visible location, and must not be hidden or buried. This Section does not apply to Addons.
+
+5. Modifications and Ports
+5.1. Private modifications are permitted under Section 2.3.
+5.2. Porting the Mod to other Minecraft versions or mod loaders is permitted as the sole exception to Sections 3.1 and 3.2, provided that: (a) the port preserves all functionality of the original version (bug fixes are allowed); (b) the port is distributed under this same license (LbJZ), using a version that may be newer than, but not lower than, the version included with the ported Mod version; (c) the port clearly credits the original Mod name and version, the Mod author (Ja5tr1Z), the License name and version (LbJZ 1.0.0), and a link to the Official Repository; and (d) the porter claims authorship only of the adaptation code and does not claim rights to the original code or assets.
+5.3. You may create, publish, and distribute Addons under any license, provided they do not copy, modify, bundle, embed, or redistribute any part of the Mod's code or Assets.
+
+6. Assets
+All assets are part of the Mod and are protected under the same terms as the code. You may not use, copy, or distribute assets separately from the Mod.
+
+7. Termination and Restoration
+Any violation of this License automatically terminates your rights to use the Mod. If the violation is fully cured within 45 days from its commencement, your rights are restored only upon the Licensor's written confirmation that the violation has been resolved.
+
+For the purposes of this Section:
+(a) A violation involving the publication or distribution of a violating version begins on the date that version is first published or otherwise made publicly available.
+(b) Any other violation begins on the date the prohibited conduct first occurs.
+(c) If a violation involves both cases described above, the earlier date applies.
+
+8. Disclaimer of Warranty and Limitation of Liability
+THE MOD IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED. THE AUTHOR IS NOT LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THE MOD. IN NO EVENT SHALL THE LICENSOR BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE MOD.
+
+9. License Changes
+The Licensor may publish updated versions of this License or remove it at any time. Each version of the Mod is governed by the version of the License included with that Mod version at the time of distribution. The Licensor is not obligated to notify users of changes, but may do so via the Official Repository.
+
+10. Governing Law
+This License is governed by the laws of the Russian Federation.

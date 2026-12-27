@@ -1,0 +1,15 @@
+{
+  "mod_by_ja5tr1z.configuration.title": "Mod by Ja5tr1Z",
+  "mod_by_ja5tr1z.config.movement_mode": "1. Режим перемещения предметов",
+  "mod_by_ja5tr1z.config.movement_mode.vanilla": "Ванильный",
+  "mod_by_ja5tr1z.config.movement_mode.drag": "Перетаскивание",
+  "mod_by_ja5tr1z.config.delay_first_tab": "2. Время переключения вкладок при наведении курсора с предметом",
+  "mod_by_ja5tr1z.config.delay_first_tab.default": "По умолчанию",
+  "mod_by_ja5tr1z.config.delay_first_tab.custom": "Своё значение",
+  "mod_by_ja5tr1z.config.tab_switch_delay": "3. Время до переключения вкладки при наведении",
+  "mod_by_ja5tr1z.config.tab_switch_delay.tooltip": "Учитывается только когда настройка 2 установлена на \"Своё значение\"",
+  "mod_by_ja5tr1z.config.tab_switch_delay.range": "0 - 500000 (в мс)",
+  "key.mod_by_ja5tr1z.right_click_analog": "Аналог ПКМ",
+  "key.mod_by_ja5tr1z.left_click_analog": "Аналог ЛКМ",
+  "category.mod_by_ja5tr1z": "Mod by Ja5tr1Z"
+}
