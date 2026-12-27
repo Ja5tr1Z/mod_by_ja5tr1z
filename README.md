@@ -1,25 +1,21 @@
+# Mod by Ja5tr1Z
 
-Installation information
-=======
+Мод, меняющий стандартную привычную схему управления инвентарём на новую, схему с удерживанием клавиш.
 
-This template repository can be directly cloned to get you started with a new
-mod. Simply create a new repository cloned from this one, by following the
-instructions provided by [GitHub](https://docs.github.com/en/repositories/creating-and-managing-repositories/creating-a-repository-from-a-template).
+Minecraft 1.21.1 | NeoForge 21.1.268 | версия 0.0.0BETA
 
-Once you have your clone, simply open the repository in the IDE of your choice. The usual recommendation for an IDE is either IntelliJ IDEA or Eclipse.
+## Управление
 
-If at any point you are missing libraries in your IDE, or you've run into problems you can
-run `gradlew --refresh-dependencies` to refresh the local cache. `gradlew clean` to reset everything 
-{this does not affect your code} and then start the process again.
+- Аналог ПКМ (по умолчанию пробел) - работает как ПКМ в ванили, кладёт по одному предмету в ячейку.
+- Аналог ЛКМ (по умолчанию левый Alt) - работает как ЛКМ в ванили при зажатии, распределяет стек по ячейкам, над которыми прошёл курсор.
 
-Mapping Names:
-============
-By default, the MDK is configured to use the official mapping names from Mojang for methods and fields 
-in the Minecraft codebase. These names are covered by a specific license. All modders should be aware of this
-license. For the latest license text, refer to the mapping file itself, or the reference copy here:
-https://github.com/NeoForged/NeoForm/blob/main/Mojang.md
+## Сборка
 
-Additional Resources: 
-==========
-Community Documentation: https://docs.neoforged.net/  
-NeoForged Discord: https://discord.neoforged.net/
+Нужна Java 21. В папке "mod_by_ja5tr1z-main" выполнить ".\gradlew.bat build".
+Готовый файл: "mod_by_ja5tr1z-main\build\libs\mod_by_ja5tr1z-0.0.0BETA.jar".
+Для запуска тестовой версии: ".\gradlew.bat runClient".
+
+## Авторы и лицензия
+
+Ja5tr1Z (promts), tsezar (debug), AI (Code).
+Лицензия: LbJZ 1.0.0, полный текст - в "LICENSE.txt".
